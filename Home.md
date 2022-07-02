@@ -94,7 +94,8 @@ Project is created on visual studio community 2022. It can be open on latest ver
 There are some dependencies and packages required to access this project. Please find the dependencies and packages on another screenshot.
 
 ![image](https://user-images.githubusercontent.com/8185026/176988025-980523d1-878e-45a3-b125-dd618c9e9410.png)
-![image](https://user-images.githubusercontent.com/8185026/176988027-40b7291b-405a-4682-b017-d6322e1ace00.png)
+![image](https://user-images.githubusercontent.com/8185026/176988185-9b2dbe68-6530-4e41-aa79-0af5f6f97991.png)
+
 
  
 
