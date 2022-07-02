@@ -38,22 +38,22 @@ Collections
 /api/v1/collections/get-all
 Albums
 /api/v1/albums/get-all
-/api/v1/albums/album ([/api/v1/albums/album?id=2](https://localhost:7107/api/v1/posts/post?id=2))
+/api/v1/albums/album ([/api/v1/albums/album?id=2])
 /api/v1/albums/create
-/api/v1/albums/delete ([/api/v1/albums/delete?id=2](https://localhost:7107/api/v1/posts/post?id=2))
-/api/v1/albums/update ([/api/v1/albums/update?id=2](https://localhost:7107/api/v1/posts/post?id=2))
+/api/v1/albums/delete ([/api/v1/albums/delete?id=2])
+/api/v1/albums/update ([/api/v1/albums/update?id=2])
 Posts
 /api/v1/posts/get-all
-/api/v1/posts/post ([/api/v1/posts/post?id=2](https://localhost:7107/api/v1/posts/post?id=2)) 
+/api/v1/posts/post ([/api/v1/posts/post?id=2]) 
 /api/v1/posts/create 
-/api/v1/posts/delete ([/api/v1/posts/delete?id=2](https://localhost:7107/api/v1/posts/post?id=2))
-/api/v1/posts/update ([/api/v1/posts/update?id=2](https://localhost:7107/api/v1/posts/post?id=2))
+/api/v1/posts/delete ([/api/v1/posts/delete?id=2])
+/api/v1/posts/update ([/api/v1/posts/update?id=2])
 Users
 /api/v1/users/get-all
-/api/v1/users/user (/api/v1/users/user?id=2)
+/api/v1/users/user ([/api/v1/users/user?id=2])
 /api/v1/users/create
-/api/v1/users/delete (/api/v1/users/delete?id=2)
-/api/v1/users/update (/api/v1/users/update?id=2)
+/api/v1/users/delete ([/api/v1/users/delete?id=2])
+/api/v1/users/update ([/api/v1/users/update?id=2])
 
 Data source
 	https://jsonplaceholder.typicode.com/
