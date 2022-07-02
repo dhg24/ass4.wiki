@@ -35,9 +35,11 @@ Having a solid code structure
 Endpoints
 
 **Collections**
+
 /api/v1/collections/get-all
 
 **Albums**
+
 /api/v1/albums/get-all
 
 /api/v1/albums/album ([/api/v1/albums/album?id=2])
@@ -49,6 +51,7 @@ Endpoints
 /api/v1/albums/update ([/api/v1/albums/update?id=2])
 
 **Posts**
+
 /api/v1/posts/get-all
 
 /api/v1/posts/post ([/api/v1/posts/post?id=2]) 
@@ -61,6 +64,7 @@ Endpoints
 
 
 **Users**
+
 /api/v1/users/get-all
 
 /api/v1/users/user ([/api/v1/users/user?id=2])
@@ -72,6 +76,7 @@ Endpoints
 /api/v1/users/update ([/api/v1/users/update?id=2])
 
 **Data source**
+
 https://jsonplaceholder.typicode.com/
 
 Authorization
